@@ -1,0 +1,12 @@
+[dependencies]
+opentelemetry = "1.24.0"
+opentelemetry-exporter-otlp = "1.24.0"
+opentelemetry-sdk = "1.24.0"
+opentelemetry-semantic-conventions = "0.45b0"  # includes genai draft
+
+# Optional framework deps (installed by user)
+langchain-core = { version = ">=0.2.0", optional = true }
+crewai = { version = ">=0.30.0", optional = true }
+openai = "*"
+anthropic = "*"
+google-generativeai = "*"
